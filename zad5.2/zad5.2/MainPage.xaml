@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<CarouselPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:zd4_moskvina_"
+            x:Class="zad5.2.MainPage">
+
+    <CarouselPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </CarouselPage.Resources>
+
+    <!-- Страница 1: Кнопки STATIC/HOVER/PRESSED -->
+    <local:CarouselPage1 Title="кнопки"/>
+
+    <!-- Страница 2: Sliders -->
+    <local:CarouselPage2 Title="слайдеры"/>
+
+    <!-- Страница 3: Dropdown и Switch -->
+    <local:CarouselPage3 Title="выбор"/>
+
+
+</CarouselPage>

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "kLMMf2fQzMU=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Egor\\Desktop\\шарага\\учебка мироша эдишн\\zad5.2\\zad5.2.Android\\zad5.2.Android.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Не удалось загрузить индекс служб для источника https://api.nuget.org/v3/index.json.\r\n  Произошла ошибка при отправке запроса.\r\n  Невозможно разрешить удаленное имя: 'api.nuget.org'",
+      "projectPath": "C:\\Users\\Egor\\Desktop\\шарага\\учебка мироша эдишн\\zad5.2\\zad5.2.Android\\zad5.2.Android.csproj",
+      "filePath": "C:\\Users\\Egor\\Desktop\\шарага\\учебка мироша эдишн\\zad5.2\\zad5.2.Android\\zad5.2.Android.csproj",
+      "libraryId": "Xamarin.Forms",
+      "targetGraphs": []
+    }
+  ]
+}
